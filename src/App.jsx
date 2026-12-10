@@ -26,6 +26,7 @@ import Balaustres from './components/balaustres/Balaustres';
 import Pranchas from './components/pranchas/Pranchas';
 import Editais from './components/editais/Editais';
 import AuditoriaFinanceira from './components/financeiro/AuditoriaFinanceira';
+import ConciliacaoBancaria from './components/financeiro/ConciliacaoBancaria';
 import Obrigacoes from './components/financeiro/Obrigacoes';
 import VisaoGeral from './components/sistema/VisaoGeral';
 import LojasVisitantes from './components/irmaos/LojasVisitantes';
@@ -202,6 +203,7 @@ function App() {
     'email-irmaos': '📧 Central E-Mail',
     'relatorio-financeiro': '📊 Conferir Finanças',
     'auditoria-financeira': '🔍 Auditoria Financeira',
+    'conciliacao-bancaria': '🏦 Conciliação Bancária',
     'obrigacoes': '🧾 Obrigações',
     'caridade': '❤️ Caridade',
     'eventos': '🎉 Eventos',
@@ -1849,6 +1851,7 @@ ${filho.falecido ? `<div class="info-item"><span class="info-label">Status:</spa
                   {currentPage === 'email-irmaos' && '📧 Central E-Mail'}
                   {currentPage === 'relatorio-financeiro' && '📊 Conferir Finanças'}
                   {currentPage === 'auditoria-financeira' && '🔍 Auditoria Financeira'}
+                  {currentPage === 'conciliacao-bancaria' && '🏦 Conciliação Bancária'}
                   {currentPage === 'obrigacoes' && '🧾 Obrigações'}
                   {currentPage === 'lojas-visitantes' && '🏛️ Lojas Maçônicas'}
                   {currentPage === 'caridade' && '❤️ Caridade'}
@@ -2273,6 +2276,15 @@ ${filho.falecido ? `<div class="info-item"><span class="info-label">Status:</spa
 
         {currentPage === 'obrigacoes' && (
           <Obrigacoes userData={userData} showSuccess={showSuccess} showError={showError} />
+        )}
+
+        {currentPage === 'conciliacao-bancaria' && (
+          <ConciliacaoBancaria
+            userData={userData}
+            permissoes={permissoes}
+            showSuccess={showSuccess}
+            showError={showError}
+          />
         )}
 
         {currentPage === 'auditoria-financeira' && (
