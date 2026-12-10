@@ -155,6 +155,7 @@ export const PAGINAS = {
   'creditos-debitos': ['financeiro', 'ver'],
   'categorias-financeiras': ['financeiro', 'ver'],
   'relatorio-financeiro': ['financeiro', 'ver'],
+  'conciliacao-bancaria': ['financeiro', 'editar'],
   'dashboard-presenca': ['presenca', 'editar'],
   'cadastro-sessao': ['presenca', 'editar'],
   'lista-sessoes': ['presenca', 'editar'],
