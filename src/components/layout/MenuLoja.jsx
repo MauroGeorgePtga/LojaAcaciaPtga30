@@ -54,6 +54,7 @@ export default function MenuLoja({
       { pagina: 'categorias-financeiras', icone: '🏷️', label: 'Categorias', mostrar: ver('financeiro') },
       { pagina: 'eventos-comemorativos', icone: '🍽️', label: 'Ágape & Festas', mostrar: ver('financeiro') },
       { pagina: 'relatorio-financeiro', icone: '📊', label: 'Conferir Finanças', mostrar: ver('financeiro') },
+      { pagina: 'conciliacao-bancaria', icone: '🏦', label: 'Conciliação Bancária', mostrar: editar('financeiro') },
       { pagina: 'obrigacoes', icone: '🧾', label: 'Obrigações', mostrar: ver('financeiro') },
       { pagina: 'auditoria-financeira', icone: '🔍', label: 'Auditoria Financeira', mostrar: podeAuditoria },
     ]},
